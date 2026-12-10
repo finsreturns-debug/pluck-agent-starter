@@ -1,7 +1,7 @@
 # pluck-agent-starter
 
 A small, runnable starter kit for [Pluck](https://plucklive.com) — the live-commerce API
-surface at [plucklive.com/agents](https://plucklive.com/agents) (16 pay-per-call x402 v2
+surface at [plucklive.com/agents](https://plucklive.com/agents) (20+ pay-per-call x402 v2
 endpoints on Base USDC, Tempo MPP, and an official Streamable HTTP MCP server).
 
 Everything here is checked in as plain Node.js with **zero dependencies**: one CLI, one
