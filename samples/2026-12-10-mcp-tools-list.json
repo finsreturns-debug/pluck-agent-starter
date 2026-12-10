@@ -1,0 +1,98 @@
+{
+  "serverInfo": {
+    "name": "pluck-mcp",
+    "version": "1.2.0"
+  },
+  "protocolVersion": "2025-06-18",
+  "toolCount": 22,
+  "tools": [
+    {
+      "name": "extract_url_markdown",
+      "description": "Extract clean Markdown, title, headings, price, links, and JSON-LD types from any public URL."
+    },
+    {
+      "name": "detect_store_tech_stack",
+      "description": "Detect ecommerce platform (Shopify/WooCommerce/Webflow), payment rails, TikTok/Meta pixels, and apps on any storefront URL."
+    },
+    {
+      "name": "classify_buyer_intent",
+      "description": "Classify a shopper comment or DM into buying intent (ready_to_buy, price_objection, shipping_question, product_doubt, spam) + urgency via Google Jev."
+    },
+    {
+      "name": "audit_seo_geo_meta",
+      "description": "Audit any public URL for Technical SEO + AI/GEO Readiness (0-100 score, JSON-LD, OpenGraph, robots.txt AI crawlers, llms.txt, fixes)."
+    },
+    {
+      "name": "verify_email",
+      "description": "Verify any email address via RFC syntax, live DNS MX lookup, disposable/role checks, and email provider detection."
+    },
+    {
+      "name": "inspect_domain_intel",
+      "description": "Inspect any public domain for DNS A/MX/NS, SPF/DMARC email auth, DNS provider, and live HTTPS headers."
+    },
+    {
+      "name": "inspect_github_repo",
+      "description": "Fetch public GitHub repository stars, forks, license, topics, latest release, and README excerpt."
+    },
+    {
+      "name": "extract_reddit_thread",
+      "description": "Extract any public Reddit thread post and top 15 comments into clean structured JSON."
+    },
+    {
+      "name": "extract_shopify_product",
+      "description": "Extract deterministic structured title, price, currency, variants, stock, images, and facts from any public Shopify or ecommerce product URL."
+    },
+    {
+      "name": "check_tiktok_compliance",
+      "description": "Screen a TikTok Shop or UGC script for banned medical, before/after, income, counterfeit, or fake-urgency claims via Google Jev."
+    },
+    {
+      "name": "score_tiktok_hook",
+      "description": "Evaluate a single 3-second TikTok Shop opening hook (5-220 chars) on scroll-stop power, curiosity gap, and visual proof via Google Jev (gemini-decision-1). Returns a 0-3 retention score, verdict, and criteria breakdown."
+    },
+    {
+      "name": "generate_tiktok_script",
+      "description": "Generate 3 viral opening hooks and a timed 30-second shot-by-shot TikTok Shop UGC script."
+    },
+    {
+      "name": "generate_objection_replies",
+      "description": "Generate 3 English and 2 French grounded live-host replies that resolve a specific shopper checkout objection without inventing specs or discounts, plus a visual cameraCue (host or closeup) and closing prompt."
+    },
+    {
+      "name": "audit_product_url",
+      "description": "Scrape any public Shopify or store URL into a TikTok Shop CRO audit, missing trust signals, 5 checkout blockers, and 3 rewritten hooks."
+    },
+    {
+      "name": "ask_product_host",
+      "description": "Ask a live Pluck AI shopping host a shopper question strictly grounded in the product drop verified fact sheet. Call list_live_drops first to obtain a valid dropId. Returns answer text and visual cameraCue."
+    },
+    {
+      "name": "batch_verify_emails",
+      "description": "Batch verify up to 50 email addresses in parallel (live DNS MX, RFC 7505 Null MX, disposable & role checks)."
+    },
+    {
+      "name": "batch_extract_urls",
+      "description": "Batch extract up to 12 public URLs in parallel into clean Markdown, title, price, and JSON-LD."
+    },
+    {
+      "name": "full_store_audit",
+      "description": "All-in-one Ecommerce & TikTok Growth Dossier: scrape, tech stack, SEO/GEO audit, CRO blockers, and 30s TikTok script."
+    },
+    {
+      "name": "tiktok_campaign_pack",
+      "description": "Complete 7-Day TikTok Shop Launch Kit: grounded host pack, Jev-ranked hooks, compliance check, 30s script & EN+FR objections."
+    },
+    {
+      "name": "enrich_company",
+      "description": "Zero-LLM B2B Company & Storefront Enrichment: DNS/MX/SPF/DMARC, tech stack & ad pixels, verified social profiles, public contact emails & key pages."
+    },
+    {
+      "name": "batch_enrich_companies",
+      "description": "Batch Zero-LLM B2B Company & Storefront Enrichment for up to 10 company domains in parallel: returns DNS/MX/SPF/DMARC, tech stack, ad/payment pixels, verified socials & public contact emails."
+    },
+    {
+      "name": "list_live_drops",
+      "description": "List active interactive AI shopping drops on Pluck."
+    }
+  ]
+}

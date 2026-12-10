@@ -1,0 +1,169 @@
+{
+  "httpStatus": 402,
+  "wwwAuthenticate": "Payment id=\"mgh_2304_rCX7D_z0YtjtGCm24zah_Cv2SIb3BoaxHg\", realm=\"plucklive.com\", method=\"tempo\", intent=\"charge\", request=\"eyJhbW91bnQiOiIyMDAwIiwiY3VycmVuY3kiOiIweDIwYzAwMDAwMDAwMDAwMDAwMDAwMDAwMDZhMzdEQTVDOTk2ODc0QkUiLCJtZXRob2REZXRhaWxzIjp7ImNoYWluSWQiOjQyMTd9LCJyZWNpcGllbnQiOiIweEY2ZTMxNjZCZjUyNzUxODEzMjE1QTBlMkJGMmY5NkI2ZjdEZEMyMjgifQ\", description=\"Deterministic domain intelligence: DNS A/MX",
+  "x402": {
+    "x402Version": 2,
+    "error": "Payment Required via x402 v2 (Base USDC), Tempo MPP, or x-pluck-key header. Try 5 free calls/day at https://plucklive.com/agents, unlock an instant $5 one-time unlimited key at https://plucklive.com/pricing, or use card plans at https://mcpize.com/mcp/server-1796844864904",
+    "resource": {
+      "url": "https://plucklive.com/api/x402/domain-intel?domain=plucklive.com",
+      "method": "GET",
+      "description": "Deterministic domain intelligence: DNS A/MX/NS, SPF/DMARC records, DNS provider & live HTTPS headers ($0.002 Base USDC)",
+      "mimeType": "application/json",
+      "tags": [
+        "DNS",
+        "Security",
+        "Domain",
+        "Data"
+      ],
+      "serviceName": "Pluck"
+    },
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "amount": "2000",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+        "maxTimeoutSeconds": 300,
+        "extra": {
+          "name": "USD Coin",
+          "version": "2"
+        }
+      }
+    ],
+    "extensions": {
+      "bazaar": {
+        "info": {
+          "input": {
+            "type": "http",
+            "method": "GET",
+            "queryParams": {
+              "domain": "plucklive.com"
+            }
+          },
+          "output": {
+            "type": "json",
+            "example": {
+              "domain": "plucklive.com",
+              "httpsReachable": true,
+              "httpStatus": 200,
+              "dnsProvider": "Njalla",
+              "hasSpf": true,
+              "hasDmarc": false,
+              "securityScore": 75,
+              "latencyMs": 180
+            }
+          }
+        },
+        "schema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "required": [
+            "input"
+          ],
+          "properties": {
+            "input": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "http"
+                },
+                "method": {
+                  "type": "string",
+                  "enum": [
+                    "GET"
+                  ]
+                },
+                "queryParams": {
+                  "type": "object",
+                  "properties": {
+                    "domain": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "required": [
+                "type",
+                "method"
+              ]
+            },
+            "output": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "json"
+                },
+                "example": {
+                  "type": "object",
+                  "properties": {
+                    "domain": {
+                      "type": "string"
+                    },
+                    "httpsReachable": {
+                      "type": "boolean"
+                    },
+                    "httpStatus": {
+                      "type": "number"
+                    },
+                    "dnsProvider": {
+                      "type": "string"
+                    },
+                    "hasSpf": {
+                      "type": "boolean"
+                    },
+                    "hasDmarc": {
+                      "type": "boolean"
+                    },
+                    "securityScore": {
+                      "type": "number"
+                    },
+                    "latencyMs": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "required": [
+                "type"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "body": {
+    "x402Version": 2,
+    "error": "Payment Required via x402 v2 (Base USDC), Tempo MPP, or x-pluck-key header. Try 5 free calls/day at https://plucklive.com/agents, unlock an instant $5 one-time unlimited key at https://plucklive.com/pricing, or use card plans at https://mcpize.com/mcp/server-1796844864904",
+    "accepts": [
+      {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "amount": "2000",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+        "maxTimeoutSeconds": 300,
+        "extra": {
+          "name": "USD Coin",
+          "version": "2"
+        }
+      }
+    ],
+    "resource": {
+      "url": "https://plucklive.com/api/x402/domain-intel?domain=plucklive.com",
+      "method": "GET",
+      "description": "Deterministic domain intelligence: DNS A/MX/NS, SPF/DMARC records, DNS provider & live HTTPS headers ($0.002 Base USDC)",
+      "mimeType": "application/json",
+      "tags": [
+        "DNS",
+        "Security",
+        "Domain",
+        "Data"
+      ],
+      "serviceName": "Pluck"
+    }
+  }
+}

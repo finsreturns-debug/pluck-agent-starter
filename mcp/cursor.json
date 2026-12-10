@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pluck": {
+      "url": "https://plucklive.com/api/mcp",
+      "headers": { "x-pluck-key": "plk1_REPLACE_WITH_YOUR_KEY_OR_OMIT" }
+    }
+  }
+}
